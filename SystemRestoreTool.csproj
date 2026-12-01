@@ -32,7 +32,7 @@
 
   <!-- Microsoft.Dism NuGet — нативная управляемая обёртка над DISM API -->
   <ItemGroup>
-    <PackageReference Include="Microsoft.Dism" Version="3.2.0" />
+    <PackageReference Include="Microsoft.Dism" Version="6.1.0" />
   </ItemGroup>
 
   <!-- System.Management для WMI (проверка EFI, дисков и т.д.) -->
